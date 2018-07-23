@@ -24,3 +24,11 @@ docker run -d \
            fanvinga/docker-cfpanel
 ```
 Just replace the environment variable with yours then run!
+
+### Docker Installation
+
+If you don't have Docker, please install the Docker first.
+
+```
+curl -sSL https://get.docker.com/ | sh
+```
