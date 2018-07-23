@@ -1,0 +1,26 @@
+## Manual Installation
+
+### Requirements
+
++ PHP 7.0+ installed (with cURL and APCu Cache)
++ Web server (Nginx, Apache, etc.)
++ Cloudflare Partner account
+
+### Configuration
+
+Just copy `config.example.php` to `config.php` and edit it with your information. `config.php` in parent directory is also supported and is preferred.
+
+## Deploy it on Docker
+
+The Dockerfile is provided by [FAN VINGA](https://github.com/fanvinga). [More information](https://github.com/fanvinga/dockerfiles/tree/master/cfpanel)
+
+### Guide 
+
+```
+docker run -d \
+           -e HOST_KEY=Replace_This_with_Your_Partner_API_KEY \
+           -e HOST_MAIL= Replace_This_with_Your_Partner_Email   \
+           -p Replace_This_with_Your_Port:80               \
+           fanvinga/docker-cfpanel
+```
+Just replace the environment variable with yours then run!
