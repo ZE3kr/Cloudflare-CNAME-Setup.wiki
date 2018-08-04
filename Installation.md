@@ -2,7 +2,7 @@
 
 ### Requirements
 
-+ PHP 7.0+ installed (with cURL and APCu Cache)
++ PHP 7.0+ installed (with cURL, APCu Cache, JSON and Gettext.)
 + Web server (Nginx, Apache, etc.)
 + Cloudflare Partner account
 
