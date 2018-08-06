@@ -20,6 +20,7 @@ The Dockerfile is provided by [FAN VINGA](https://github.com/fanvinga). [More in
 docker run -d \
            -e HOST_KEY=Replace_This_with_Your_Partner_API_KEY \
            -e HOST_MAIL= Replace_This_with_Your_Partner_Email   \
+           -e TITLE=Replace_This_With_Title_You_Want \
            -p Replace_This_with_Your_Port:80               \
            fanvinga/docker-cfpanel
 ```
