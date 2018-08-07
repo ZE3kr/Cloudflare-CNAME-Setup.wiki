@@ -10,7 +10,7 @@ docker run -d \
            -e HOST_MAIL= Replace_This_with_Your_Partner_Email   \
            -e TITLE=Replace_This_With_Title_You_Want            \
            -p Replace_This_with_Your_Port:80                    \
-           fanvinga/docker-cfpanel
+           ze3kr/cloudflare
 ```
 
 Just replace the environment variable with yours then run!
