@@ -11,6 +11,8 @@ docker run -d \
            ze3kr/cloudflare
 ```
 
+Note that for the parameter `-p`, you should keep the suffix `:80`. For example, if you want to deploy it on 8080 port of your server, you should set it to `-p 8080:80`.
+
 Just replace the environment variable with yours then run!
 
 ### Docker Tags
