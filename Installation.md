@@ -19,7 +19,6 @@ Just replace the environment variable with yours then run!
 
 + stable: The latest releases
 + latest: Default. The master branch of this repo.
-+ dev: The develop branch of this repo. (Not recommend!)
 
 ### Docker Installation
 
