@@ -2,7 +2,7 @@
 
 ### Guide
 
-```
+```bash
 docker run -d \
            -e HOST_KEY=Replace_This_with_Your_Partner_API_KEY   \
            -e HOST_MAIL=Replace_This_with_Your_Partner_Email    \
@@ -24,7 +24,7 @@ Just replace the environment variable with yours then run!
 
 If you don't have Docker, please install the Docker first.
 
-```
+```bash
 curl -sSL https://get.docker.com/ | sh
 ```
 
@@ -32,9 +32,24 @@ curl -sSL https://get.docker.com/ | sh
 
 ### Requirements
 
-+ PHP 7.0+ installed (with cURL, APCu Cache, JSON and Gettext.)
++ PHP 7.0+ installed (with cURL, APCu Cache, JSON, and Gettext.)
 + Web server (Nginx, Apache, etc.)
 + Cloudflare Partner account
+
+### Dependencies
+
+You will need to run the following codes to install the dependencies:
+
+```bash
+composer install --no-dev -o
+```
+
+If you do not have the <code>composer</code>, install it first (you may need to run it with <code>sudo</code>):
+
+```bash
+curl -sS https://getcomposer.org/installer | php
+mv composer.phar /usr/local/bin/composer
+```
 
 ### Configuration
 
