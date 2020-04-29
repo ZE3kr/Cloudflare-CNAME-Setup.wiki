@@ -2,18 +2,24 @@
 
 ### Guide
 
+Just run:
+
 ```bash
 docker run -d \
            -e HOST_KEY=Replace_This_with_Your_Partner_API_KEY   \
            -e HOST_MAIL=Replace_This_with_Your_Partner_Email    \
            -e TITLE=Replace_This_With_Title_You_Want            \
-           -p Replace_This_with_Your_Port:80                    \
+           -p 8080:80                    \
            ze3kr/cloudflare
 ```
 
-Note that for the parameter `-p`, you should keep the suffix `:80`. For example, if you want to deploy it on 8080 port of your server, you should set it to `-p 8080:80`.
+Just replace the environment variable with yours then run! Moreover, if you don't want to use a partner account, just run:
 
-Just replace the environment variable with yours then run!
+```bash
+docker run -d -p 8080:80 ze3kr/cloudflare
+```
+
+By default, it listens to the port `8080`. If you want to change the listening port, just change the `-p` parameter. Note that you should keep the suffix `:80`. For example, if you want to deploy it on 80 port of your server, you should set it to `-p 80:80`.
 
 ### Docker Tags
 
