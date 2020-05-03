@@ -1,8 +1,14 @@
 ## Deploy it on Docker
 
-### Guide
+### Installiation Guide
 
 Just run:
+
+```bash
+docker run -d -p 8080:80 ze3kr/cloudflare
+```
+
+Moreover, if you want to use a partner account or customize your title, just run (replace the environment variable):
 
 ```bash
 docker run -d \
@@ -11,12 +17,6 @@ docker run -d \
            -e TITLE=Replace_This_With_Title_You_Want            \
            -p 8080:80                    \
            ze3kr/cloudflare
-```
-
-Just replace the environment variable with yours then run! Moreover, if you don't want to use a partner account, just run:
-
-```bash
-docker run -d -p 8080:80 ze3kr/cloudflare
 ```
 
 By default, it listens to the port `8080`. If you want to change the listening port, just change the `-p` parameter. Note that you should keep the suffix `:80`. For example, if you want to deploy it on 80 port of your server, you should set it to `-p 80:80`.
@@ -34,20 +34,30 @@ If you don't have Docker, please install the Docker first.
 curl -sSL https://get.docker.com/ | sh
 ```
 
-## Manual Installation
+## Install via Composer
 
 ### Requirements
 
 + PHP 7.0+ installed (with cURL, APCu Cache, JSON, and Gettext.)
-+ Web server (Nginx, Apache, etc.)
-+ Cloudflare Partner account
++ Web server that can run PHP (Nginx with `php-fpm`, Apache, etc.)
 
-### Dependencies
+### Installiation Guide
 
-You will need to run the following codes to install the dependencies:
+Just run:
+
+```
+composer create-project ze3kr/cloudflare-cname-setup --no-dev
+```
+
+It will download the project and all dependencies in `./cloudflare-cname-setup` folder.
+
+### Cloned from Github
+
+If you cloned this project from GitHub, then run this to install the dependency:
 
 ```bash
-composer install --no-dev -o
+cd ./Cloudflare-CNAME-Setup
+composer install --no-dev
 ```
 
 If you do not have the <code>composer</code>, install it first (you may need to run it with <code>sudo</code>):
@@ -60,3 +70,5 @@ mv composer.phar /usr/local/bin/composer
 ### Configuration
 
 Just copy `config.example.php` to `config.php` and edit it with your information. `config.php` in parent directory is also supported and is preferred.
+
+The Apache configuration is at `./.htaccess` and the Nginx is at `.docker/nginx.conf`. You need to change the `root` dictionary if you choose to use Nginx.
