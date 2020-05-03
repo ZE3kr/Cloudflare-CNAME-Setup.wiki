@@ -69,6 +69,6 @@ mv composer.phar /usr/local/bin/composer
 
 ### Configuration
 
-Just copy `config.example.php` to `config.php` and edit it with your information. `config.php` in parent directory is also supported and is preferred.
+If you want to use a partner account or customize the title, just copy `config.example.php` to `config.php` and edit it with your information. `config.php` in parent directory is also supported and is preferred.
 
-The Apache configuration is at `./.htaccess` and the Nginx is at `.docker/nginx.conf`. You need to change the `root` dictionary if you choose to use Nginx.
+The Apache configuration is at `./.htaccess` and the Nginx is at `.docker/nginx.conf`. If you choose to use Nginx, you need to change the `root` and `fastcgi_pass` dictionaries.
